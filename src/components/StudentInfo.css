@@ -1,0 +1,53 @@
+/* Bendras konteineris */
+.student-container {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  background-color: #0766aa; /* šviesiai mėlynas fonas */
+  min-height: 100vh;
+}
+
+/* Kiekvieno studento kortelė */
+.student-card {
+  background-color: #ffffff; /* kontrastinga su fonu */
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Kortelės hover efektas */
+.student-card:hover {
+  box-shadow: 0 10px 14px rgba(0, 16, 24, 0.15);
+}
+
+/* Studentų vardai */
+.student-card h3 {
+  margin-top: 0;
+  color: #1e88e5;
+  font-size: 20px;
+}
+
+/* Paprastas tekstas kortelėje */
+.student-card p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Rezultatų blokas */
+.results {
+  margin-top: 30px;
+  background-color: #fce4ec; /* šviesiai rožinis fonas */
+  padding: 16px;
+  border-left: 5px solid #ec407a;
+  border-radius: 8px;
+}
+
+.results p {
+  margin: 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #880e4f;
+}
